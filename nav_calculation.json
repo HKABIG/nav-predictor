@@ -1,0 +1,325 @@
+{
+    "previous_nav": 13.8863,
+    "estimated_nav": 13.9345,
+    "nav_change": 0.0482,
+    "nav_change_percent": 0.3473,
+    "total_weight_processed": 85.07,
+    "holdings_processed": 45,
+    "calculation_details": [
+        {
+            "symbol": "KARURVYSYA",
+            "company_name": "Karur Vysya Bank Ltd.",
+            "weight_percent": 5.00278649,
+            "price_change_percent": -0.49,
+            "nav_impact": -0.000246
+        },
+        {
+            "symbol": "CCL",
+            "company_name": "CCL Products (India) Ltd.",
+            "weight_percent": 4.49430613,
+            "price_change_percent": -1.04,
+            "nav_impact": -0.000468
+        },
+        {
+            "symbol": "CAMPUS",
+            "company_name": "Campus Activewear Ltd.",
+            "weight_percent": 3.19239898,
+            "price_change_percent": 0.32,
+            "nav_impact": 0.000103
+        },
+        {
+            "symbol": "RUBICON",
+            "company_name": "Rubicon Research Ltd.",
+            "weight_percent": 3.00841001,
+            "price_change_percent": 2.5,
+            "nav_impact": 0.000752
+        },
+        {
+            "symbol": "AGARWALEYE",
+            "company_name": "Dr. Agarwal's Health Care Ltd.",
+            "weight_percent": 2.9743238,
+            "price_change_percent": -1.26,
+            "nav_impact": -0.000375
+        },
+        {
+            "symbol": "V2RETAIL",
+            "company_name": "V2 Retail Ltd.",
+            "weight_percent": 2.64632815,
+            "price_change_percent": -1.86,
+            "nav_impact": -0.000492
+        },
+        {
+            "symbol": "MCX",
+            "company_name": "Multi Commodity Exchange Of India Ltd.",
+            "weight_percent": 2.61595489,
+            "price_change_percent": 1.68,
+            "nav_impact": 0.00044
+        },
+        {
+            "symbol": "ASAHIINDIA",
+            "company_name": "Asahi India Glass Ltd.",
+            "weight_percent": 2.56309341,
+            "price_change_percent": -0.09,
+            "nav_impact": -2.2e-05
+        },
+        {
+            "symbol": "WABAG",
+            "company_name": "VA Tech Wabag Ltd.",
+            "weight_percent": 2.52066122,
+            "price_change_percent": -0.19,
+            "nav_impact": -4.7e-05
+        },
+        {
+            "symbol": "VIJAYA",
+            "company_name": "Vijaya Diagnostic Centre Ltd.",
+            "weight_percent": 2.39287466,
+            "price_change_percent": 0.65,
+            "nav_impact": 0.000157
+        },
+        {
+            "symbol": "VMART",
+            "company_name": "V-Mart Retail Ltd.",
+            "weight_percent": 2.34802343,
+            "price_change_percent": 1.4,
+            "nav_impact": 0.000328
+        },
+        {
+            "symbol": "SHAILY",
+            "company_name": "Shaily Engineering Plastics Ltd.",
+            "weight_percent": 2.25728837,
+            "price_change_percent": 1.45,
+            "nav_impact": 0.000328
+        },
+        {
+            "symbol": "ECLERX",
+            "company_name": "eClerx Services Ltd.",
+            "weight_percent": 2.2525882,
+            "price_change_percent": 0.52,
+            "nav_impact": 0.000118
+        },
+        {
+            "symbol": "BDL",
+            "company_name": "Bharat Dynamics Ltd.",
+            "weight_percent": 2.1804778,
+            "price_change_percent": 1.06,
+            "nav_impact": 0.00023
+        },
+        {
+            "symbol": "APARINDS",
+            "company_name": "Apar Industries Ltd.",
+            "weight_percent": 2.00829188,
+            "price_change_percent": -2.92,
+            "nav_impact": -0.000587
+        },
+        {
+            "symbol": "VARROC",
+            "company_name": "Varroc Engineering Ltd.",
+            "weight_percent": 1.9924347,
+            "price_change_percent": 0.55,
+            "nav_impact": 0.000109
+        },
+        {
+            "symbol": "JMFINANCIL",
+            "company_name": "JM Financial Ltd.",
+            "weight_percent": 1.98799948,
+            "price_change_percent": 0.63,
+            "nav_impact": 0.000126
+        },
+        {
+            "symbol": "STYRENIX",
+            "company_name": "Styrenix Performance Materials Ltd.",
+            "weight_percent": 1.96387981,
+            "price_change_percent": -0.3,
+            "nav_impact": -5.9e-05
+        },
+        {
+            "symbol": "FIVESTAR",
+            "company_name": "Five-Star Business Finance Ltd.",
+            "weight_percent": 1.92705153,
+            "price_change_percent": 0.32,
+            "nav_impact": 6.1e-05
+        },
+        {
+            "symbol": "SKYGOLD",
+            "company_name": "Sky Gold And Diamonds Ltd.",
+            "weight_percent": 1.87710269,
+            "price_change_percent": 0.61,
+            "nav_impact": 0.000114
+        },
+        {
+            "symbol": "RAINBOW",
+            "company_name": "Rainbow Children's Medicare Ltd.",
+            "weight_percent": 1.85410453,
+            "price_change_percent": 0.59,
+            "nav_impact": 0.00011
+        },
+        {
+            "symbol": "CUB",
+            "company_name": "City Union Bank Ltd.",
+            "weight_percent": 1.83682823,
+            "price_change_percent": 1.85,
+            "nav_impact": 0.00034
+        },
+        {
+            "symbol": "KEI",
+            "company_name": "Kei Industries Ltd.",
+            "weight_percent": 1.81488261,
+            "price_change_percent": 2.23,
+            "nav_impact": 0.000404
+        },
+        {
+            "symbol": "GABRIEL",
+            "company_name": "Gabriel India Ltd.",
+            "weight_percent": 1.78007231,
+            "price_change_percent": 1.75,
+            "nav_impact": 0.000311
+        },
+        {
+            "symbol": "CHALET",
+            "company_name": "Chalet Hotels Ltd.",
+            "weight_percent": 1.64524821,
+            "price_change_percent": -2.36,
+            "nav_impact": -0.000388
+        },
+        {
+            "symbol": "PGEL",
+            "company_name": "PG Electroplast Ltd.",
+            "weight_percent": 1.64260595,
+            "price_change_percent": 0.51,
+            "nav_impact": 8.3e-05
+        },
+        {
+            "symbol": "DCBBANK",
+            "company_name": "DCB Bank Ltd.",
+            "weight_percent": 1.63546496,
+            "price_change_percent": 1.14,
+            "nav_impact": 0.000186
+        },
+        {
+            "symbol": "BSOFT",
+            "company_name": "Birlasoft Ltd.",
+            "weight_percent": 1.53441131,
+            "price_change_percent": 3.02,
+            "nav_impact": 0.000463
+        },
+        {
+            "symbol": "TIRUMALCHM",
+            "company_name": "Thirumalai Chemicals Ltd.",
+            "weight_percent": 1.49853031,
+            "price_change_percent": 1.8,
+            "nav_impact": 0.000269
+        },
+        {
+            "symbol": "SYRMA",
+            "company_name": "Syrma SGS Technology Ltd.",
+            "weight_percent": 1.45997985,
+            "price_change_percent": 0.82,
+            "nav_impact": 0.000119
+        },
+        {
+            "symbol": "SONATSOFTW",
+            "company_name": "Sonata Software Ltd.",
+            "weight_percent": 1.43272249,
+            "price_change_percent": 1.89,
+            "nav_impact": 0.00027
+        },
+        {
+            "symbol": "CHOLAHLDNG",
+            "company_name": "Cholamandalam Financial Holdings Ltd.",
+            "weight_percent": 1.41433195,
+            "price_change_percent": 2.38,
+            "nav_impact": 0.000336
+        },
+        {
+            "symbol": "CHOLAFIN",
+            "company_name": "Cholamandalam Investment and Finance Company Ltd.",
+            "weight_percent": 1.39746759,
+            "price_change_percent": 0.92,
+            "nav_impact": 0.000129
+        },
+        {
+            "symbol": "CDSL",
+            "company_name": "Central Depository Services (India) Ltd.",
+            "weight_percent": 1.36026729,
+            "price_change_percent": 0.48,
+            "nav_impact": 6.6e-05
+        },
+        {
+            "symbol": "KEC",
+            "company_name": "KEC International Ltd.",
+            "weight_percent": 1.22773338,
+            "price_change_percent": 1.03,
+            "nav_impact": 0.000127
+        },
+        {
+            "symbol": "TRITURBINE",
+            "company_name": "Triveni Turbine Ltd.",
+            "weight_percent": 1.20456463,
+            "price_change_percent": 0.82,
+            "nav_impact": 9.8e-05
+        },
+        {
+            "symbol": "DEEPAKFERT",
+            "company_name": "Deepak Fertilisers And Petrochemicals Corporation Ltd.",
+            "weight_percent": 1.18176971,
+            "price_change_percent": 0.24,
+            "nav_impact": 2.9e-05
+        },
+        {
+            "symbol": "GOKEX",
+            "company_name": "Gokaldas Exports Ltd.",
+            "weight_percent": 1.13124561,
+            "price_change_percent": -1.23,
+            "nav_impact": -0.000139
+        },
+        {
+            "symbol": "MTARTECH",
+            "company_name": "MTAR Technologies Ltd.",
+            "weight_percent": 1.00685625,
+            "price_change_percent": 2.45,
+            "nav_impact": 0.000247
+        },
+        {
+            "symbol": "PREMIER",
+            "company_name": "Premier Energies Ltd.",
+            "weight_percent": 0.99871352,
+            "price_change_percent": -2.68,
+            "nav_impact": -0.000267
+        },
+        {
+            "symbol": "WEWORK",
+            "company_name": "WeWork India Management Ltd.",
+            "weight_percent": 0.98025038,
+            "price_change_percent": -1.54,
+            "nav_impact": -0.000151
+        },
+        {
+            "symbol": "SAGILITY",
+            "company_name": "Sagility Ltd.",
+            "weight_percent": 0.9455889,
+            "price_change_percent": 1.2,
+            "nav_impact": 0.000114
+        },
+        {
+            "symbol": "ROSSARI",
+            "company_name": "Rossari Biotech Ltd.",
+            "weight_percent": 0.87638751,
+            "price_change_percent": -0.52,
+            "nav_impact": -4.6e-05
+        },
+        {
+            "symbol": "JAINREC",
+            "company_name": "Jain Resource Recycling Ltd.",
+            "weight_percent": 0.83359963,
+            "price_change_percent": 0.79,
+            "nav_impact": 6.6e-05
+        },
+        {
+            "symbol": "CPPLUS",
+            "company_name": "Aditya Infotech Ltd.",
+            "weight_percent": 0.16645134,
+            "price_change_percent": 7.69,
+            "nav_impact": 0.000128
+        }
+    ]
+}

@@ -1,0 +1,362 @@
+[
+    {
+        "symbol": "BSOFT",
+        "company_name": "Birlasoft Ltd.",
+        "today_price": 377.4,
+        "yesterday_price": 366.35,
+        "price_change": 11.049999999999955,
+        "percentage_change": 3.02
+    },
+    {
+        "symbol": "CPPLUS",
+        "company_name": "Aditya Infotech Ltd.",
+        "today_price": 1587.9,
+        "yesterday_price": 1474.5,
+        "price_change": 113.40000000000009,
+        "percentage_change": 7.69
+    },
+    {
+        "symbol": "MCX",
+        "company_name": "Multi Commodity Exchange Of India Ltd.",
+        "today_price": 2436.1,
+        "yesterday_price": 2395.8,
+        "price_change": 40.29999999999973,
+        "percentage_change": 1.68
+    },
+    {
+        "symbol": "MTARTECH",
+        "company_name": "MTAR Technologies Ltd.",
+        "today_price": 3851.3,
+        "yesterday_price": 3759.2,
+        "price_change": 92.10000000000036,
+        "percentage_change": 2.45
+    },
+    {
+        "symbol": "KARURVYSYA",
+        "company_name": "Karur Vysya Bank Ltd.",
+        "today_price": 334.4,
+        "yesterday_price": 336.05,
+        "price_change": -1.650000000000034,
+        "percentage_change": -0.49
+    },
+    {
+        "symbol": "APARINDS",
+        "company_name": "Apar Industries Ltd.",
+        "today_price": 10508.5,
+        "yesterday_price": 10825,
+        "price_change": -316.5,
+        "percentage_change": -2.92
+    },
+    {
+        "symbol": "KEI",
+        "company_name": "Kei Industries Ltd.",
+        "today_price": 4887.5,
+        "yesterday_price": 4781,
+        "price_change": 106.5,
+        "percentage_change": 2.23
+    },
+    {
+        "symbol": "CHOLAFIN",
+        "company_name": "Cholamandalam Investment and Finance Company Ltd.",
+        "today_price": 1751.1,
+        "yesterday_price": 1735.1,
+        "price_change": 16.0,
+        "percentage_change": 0.92
+    },
+    {
+        "symbol": "CDSL",
+        "company_name": "Central Depository Services (India) Ltd.",
+        "today_price": 1331.2,
+        "yesterday_price": 1324.8,
+        "price_change": 6.400000000000091,
+        "percentage_change": 0.48
+    },
+    {
+        "symbol": "BDL",
+        "company_name": "Bharat Dynamics Ltd.",
+        "today_price": 1253.2,
+        "yesterday_price": 1240.1,
+        "price_change": 13.100000000000136,
+        "percentage_change": 1.06
+    },
+    {
+        "symbol": "TRITURBINE",
+        "company_name": "Triveni Turbine Ltd.",
+        "today_price": 488.6,
+        "yesterday_price": 484.65,
+        "price_change": 3.9500000000000455,
+        "percentage_change": 0.82
+    },
+    {
+        "symbol": "GOKEX",
+        "company_name": "Gokaldas Exports Ltd.",
+        "today_price": 701.15,
+        "yesterday_price": 709.85,
+        "price_change": -8.700000000000045,
+        "percentage_change": -1.23
+    },
+    {
+        "symbol": "SAGILITY",
+        "company_name": "Sagility Ltd.",
+        "today_price": 42.91,
+        "yesterday_price": 42.4,
+        "price_change": 0.509999999999998,
+        "percentage_change": 1.2
+    },
+    {
+        "symbol": "SYRMA",
+        "company_name": "Syrma SGS Technology Ltd.",
+        "today_price": 833.7,
+        "yesterday_price": 826.95,
+        "price_change": 6.75,
+        "percentage_change": 0.82
+    },
+    {
+        "symbol": "PGEL",
+        "company_name": "PG Electroplast Ltd.",
+        "today_price": 616.45,
+        "yesterday_price": 613.35,
+        "price_change": 3.1000000000000227,
+        "percentage_change": 0.51
+    },
+    {
+        "symbol": "SHAILY",
+        "company_name": "Shaily Engineering Plastics Ltd.",
+        "today_price": 1973.8,
+        "yesterday_price": 1945.5,
+        "price_change": 28.299999999999955,
+        "percentage_change": 1.45
+    },
+    {
+        "symbol": "ECLERX",
+        "company_name": "eClerx Services Ltd.",
+        "today_price": 3363.1,
+        "yesterday_price": 3345.6,
+        "price_change": 17.5,
+        "percentage_change": 0.52
+    },
+    {
+        "symbol": "CUB",
+        "company_name": "City Union Bank Ltd.",
+        "today_price": 294.2,
+        "yesterday_price": 288.85,
+        "price_change": 5.349999999999966,
+        "percentage_change": 1.85
+    },
+    {
+        "symbol": "KEC",
+        "company_name": "KEC International Ltd.",
+        "today_price": 596.8,
+        "yesterday_price": 590.7,
+        "price_change": 6.099999999999909,
+        "percentage_change": 1.03
+    },
+    {
+        "symbol": "FIVESTAR",
+        "company_name": "Five-Star Business Finance Ltd.",
+        "today_price": 427.5,
+        "yesterday_price": 426.15,
+        "price_change": 1.3500000000000227,
+        "percentage_change": 0.32
+    },
+    {
+        "symbol": "CHOLAHLDNG",
+        "company_name": "Cholamandalam Financial Holdings Ltd.",
+        "today_price": 1701.8,
+        "yesterday_price": 1662.3,
+        "price_change": 39.5,
+        "percentage_change": 2.38
+    },
+    {
+        "symbol": "DCBBANK",
+        "company_name": "DCB Bank Ltd.",
+        "today_price": 189.58,
+        "yesterday_price": 187.45,
+        "price_change": 2.130000000000024,
+        "percentage_change": 1.14
+    },
+    {
+        "symbol": "WABAG",
+        "company_name": "VA Tech Wabag Ltd.",
+        "today_price": 1273.3,
+        "yesterday_price": 1275.7,
+        "price_change": -2.400000000000091,
+        "percentage_change": -0.19
+    },
+    {
+        "symbol": "JMFINANCIL",
+        "company_name": "JM Financial Ltd.",
+        "today_price": 133.72,
+        "yesterday_price": 132.88,
+        "price_change": 0.8400000000000034,
+        "percentage_change": 0.63
+    },
+    {
+        "symbol": "CCL",
+        "company_name": "CCL Products (India) Ltd.",
+        "today_price": 1050.7,
+        "yesterday_price": 1061.75,
+        "price_change": -11.049999999999955,
+        "percentage_change": -1.04
+    },
+    {
+        "symbol": "GABRIEL",
+        "company_name": "Gabriel India Ltd.",
+        "today_price": 982.7,
+        "yesterday_price": 965.8,
+        "price_change": 16.90000000000009,
+        "percentage_change": 1.75
+    },
+    {
+        "symbol": "SONATSOFTW",
+        "company_name": "Sonata Software Ltd.",
+        "today_price": 275.25,
+        "yesterday_price": 270.15,
+        "price_change": 5.100000000000023,
+        "percentage_change": 1.89
+    },
+    {
+        "symbol": "V2RETAIL",
+        "company_name": "V2 Retail Ltd.",
+        "today_price": 1957.3,
+        "yesterday_price": 1994.4,
+        "price_change": -37.100000000000136,
+        "percentage_change": -1.86
+    },
+    {
+        "symbol": "CHALET",
+        "company_name": "Chalet Hotels Ltd.",
+        "today_price": 823.85,
+        "yesterday_price": 843.75,
+        "price_change": -19.899999999999977,
+        "percentage_change": -2.36
+    },
+    {
+        "symbol": "SKYGOLD",
+        "company_name": "Sky Gold And Diamonds Ltd.",
+        "today_price": 364.45,
+        "yesterday_price": 362.25,
+        "price_change": 2.1999999999999886,
+        "percentage_change": 0.61
+    },
+    {
+        "symbol": "JAINREC",
+        "company_name": "Jain Resource Recycling Ltd.",
+        "today_price": 371.95,
+        "yesterday_price": 369.05,
+        "price_change": 2.8999999999999773,
+        "percentage_change": 0.79
+    },
+    {
+        "symbol": "RUBICON",
+        "company_name": "Rubicon Research Ltd.",
+        "today_price": 793.35,
+        "yesterday_price": 774,
+        "price_change": 19.350000000000023,
+        "percentage_change": 2.5
+    },
+    {
+        "symbol": "TIRUMALCHM",
+        "company_name": "Thirumalai Chemicals Ltd.",
+        "today_price": 196.18,
+        "yesterday_price": 192.72,
+        "price_change": 3.460000000000008,
+        "percentage_change": 1.8
+    },
+    {
+        "symbol": "DEEPAKFERT",
+        "company_name": "Deepak Fertilisers And Petrochemicals Corporation Ltd.",
+        "today_price": 996.6,
+        "yesterday_price": 994.2,
+        "price_change": 2.3999999999999773,
+        "percentage_change": 0.24
+    },
+    {
+        "symbol": "VMART",
+        "company_name": "V-Mart Retail Ltd.",
+        "today_price": 577,
+        "yesterday_price": 569.05,
+        "price_change": 7.9500000000000455,
+        "percentage_change": 1.4
+    },
+    {
+        "symbol": "VIJAYA",
+        "company_name": "Vijaya Diagnostic Centre Ltd.",
+        "today_price": 992.45,
+        "yesterday_price": 986,
+        "price_change": 6.4500000000000455,
+        "percentage_change": 0.65
+    },
+    {
+        "symbol": "RAINBOW",
+        "company_name": "Rainbow Children's Medicare Ltd.",
+        "today_price": 1206.2,
+        "yesterday_price": 1199.1,
+        "price_change": 7.100000000000136,
+        "percentage_change": 0.59
+    },
+    {
+        "symbol": "ASAHIINDIA",
+        "company_name": "Asahi India Glass Ltd.",
+        "today_price": 932.8,
+        "yesterday_price": 933.6,
+        "price_change": -0.8000000000000682,
+        "percentage_change": -0.09
+    },
+    {
+        "symbol": "WEWORK",
+        "company_name": "WeWork India Management Ltd.",
+        "today_price": 507.35,
+        "yesterday_price": 515.3,
+        "price_change": -7.949999999999932,
+        "percentage_change": -1.54
+    },
+    {
+        "symbol": "VARROC",
+        "company_name": "Varroc Engineering Ltd.",
+        "today_price": 549,
+        "yesterday_price": 546,
+        "price_change": 3,
+        "percentage_change": 0.55
+    },
+    {
+        "symbol": "CAMPUS",
+        "company_name": "Campus Activewear Ltd.",
+        "today_price": 263.5,
+        "yesterday_price": 262.65,
+        "price_change": 0.8500000000000227,
+        "percentage_change": 0.32
+    },
+    {
+        "symbol": "AGARWALEYE",
+        "company_name": "Dr. Agarwal's Health Care Ltd.",
+        "today_price": 449.8,
+        "yesterday_price": 455.55,
+        "price_change": -5.75,
+        "percentage_change": -1.26
+    },
+    {
+        "symbol": "STYRENIX",
+        "company_name": "Styrenix Performance Materials Ltd.",
+        "today_price": 1910,
+        "yesterday_price": 1915.8,
+        "price_change": -5.7999999999999545,
+        "percentage_change": -0.3
+    },
+    {
+        "symbol": "ROSSARI",
+        "company_name": "Rossari Biotech Ltd.",
+        "today_price": 496.75,
+        "yesterday_price": 499.35,
+        "price_change": -2.6000000000000227,
+        "percentage_change": -0.52
+    },
+    {
+        "symbol": "PREMIER",
+        "company_name": "Premier Energies Ltd.",
+        "today_price": 2.91,
+        "yesterday_price": 2.99,
+        "price_change": -0.08000000000000007,
+        "percentage_change": -2.68
+    }
+]

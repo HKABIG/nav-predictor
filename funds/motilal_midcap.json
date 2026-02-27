@@ -1,0 +1,25 @@
+{
+    "static_map": {
+        "PERSISTENT": "Persistent Systems Ltd.",
+        "COFORGE": "Coforge Ltd.",
+        "PAYTM": "One97 Communications Ltd. (Paytm)",
+        "KALYANKJIL": "Kalyan Jewellers India Ltd.",
+        "DIXON": "Dixon Technologies (India) Ltd.",
+        "ZOMATO": "Eternal Ltd. (formerly Zomato Ltd.)",
+        "BHARTIARTL": "Bharti Airtel Ltd.",
+        "KEI": "KEI Industries Ltd.",
+        "ABCAPITAL": "Aditya Birla Capital Ltd.",
+        "BHARTIHEXA": "Bharti Hexacom Ltd.",
+        "POLYCAB": "Polycab India Ltd.",
+        "L&TFH": "L&T Finance Ltd.",
+        "TUBEINVEST": "Tube Investments of India Ltd.",
+        "PRESTIGE": "Prestige Estates Projects Ltd.",
+        "BSE": "BSE Ltd.",
+        "KAYNES": "Kaynes Technology India Ltd.",
+        "POLICYBZR": "PB Fintech Ltd. (PolicyBazaar)",
+        "ADANIENSOL": "Adani Energy Solutions Ltd.",
+        "RELIANCE": "Reliance Industries Ltd.",
+        "JSL": "Jindal Stainless Ltd."
+    },
+    "url": "https://groww.in/v1/api/data/mf/web/v4/scheme/search/motilal-oswal-most-focused-midcap-30-fund-direct-growth"
+}
